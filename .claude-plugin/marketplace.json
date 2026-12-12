@@ -49,6 +49,13 @@
       "category": "development",
       "source": "./plugins/img2threejs",
       "homepage": "https://github.com/hoainho/img2threejs"
+    },
+    {
+      "name": "humanizer",
+      "description": "Rewrite AI-sounding text so it reads like you: strips not-X-but-Y contrasts, forced triads, filler and stock AI phrasing. From blader/humanizer.",
+      "category": "writing",
+      "source": "./plugins/humanizer",
+      "homepage": "https://github.com/blader/humanizer"
     }
   ]
 }

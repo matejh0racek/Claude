@@ -9,8 +9,9 @@ Matej's Claude skills, packaged as a Claude Code plugin marketplace (`matej-skil
 | `playwright-cli` | Browser automation: open pages, click, fill, snapshot, screenshot, trace, mock requests, and generate Playwright tests. Needs the CLI: `npm install -g @playwright/cli` | [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) |
 | `design-md` | 74 ready-made DESIGN.md design systems (Stripe, Linear, Vercel, Apple, Notion, …). Say "make it look like Linear" and Claude drops the matching DESIGN.md into your project and builds from it | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) |
 | `img2threejs` | Turns a reference image of an object or character into a procedural, animation-ready Three.js model built in code, with staged quality gates. Needs Python 3.10+ | [hoainho/img2threejs](https://github.com/hoainho/img2threejs) |
+| `humanizer` | Rewrites AI-sounding prose so it reads like you, without changing what it says | [blader/humanizer](https://github.com/blader/humanizer) |
 
-`taste-skill` and `impeccable` are pulled straight from their authors' repos, so `claude plugin marketplace update` gets their latest versions. Playwright, awesome-design-md and img2threejs don't publish Claude Code plugins, so they're packaged here under `plugins/`. Refresh each one with its `scripts/update-*.sh` script.
+`taste-skill` and `impeccable` are pulled straight from their authors' repos, so `claude plugin marketplace update` gets their latest versions. Playwright, awesome-design-md, img2threejs and humanizer don't publish Claude Code plugins, so they're packaged here under `plugins/`. Refresh each one with its `scripts/update-*.sh` script.
 
 ## Use the skills everywhere
 
@@ -44,7 +45,7 @@ claude plugin marketplace add Leonxlnx/taste-skill && claude plugin install tast
 claude plugin marketplace add pbakaus/impeccable && claude plugin install impeccable@impeccable
 ```
 
-Sessions on *this* repo also pick the plugins up from `.claude/settings.json`.
+Sessions on *this* repo also pick the plugins up from `.claude/settings.json` (humanizer comes from `.claude/skills` here, so it isn't listed twice).
 
 ### Claude app chats (web, desktop, mobile)
 
