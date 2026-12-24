@@ -24,3 +24,10 @@ Restart Claude Code afterwards. Run it again any time to update.
 ## Adding a skill
 
 Put it in `plugins/<name>/skills/<skill>/SKILL.md`, add `plugin.json`, and list it in `.claude-plugin/marketplace.json`. Merge to `main`.
+
+## GTI Nav
+
+A turn-by-turn navigation app with a VW Polo GTI look.
+
+- `gti-nav/`: iPhone + CarPlay (see its README; the reasons behind the design are in `gti-nav/DECISIONS.md`)
+- `gti-nav-android/`: Android + Android Auto (see its README)
